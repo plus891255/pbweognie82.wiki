@@ -1,1 +1,1 @@
-noirtyrnobxbif93825987______________[{"name":"国内线路","host":"https://api.98star.cn/weiboplus"},{"name":"海外线路1","host":"https://y2.98star.cn/weiboplus"},{"name":"海外线路2","host":"https://hk.98star.cn/weiboplus"},{"name":"海外线路3","host":"http://47.243.100.160:19080/weiboplus"}]____________ngeoir93453948beiru392nbo
+noirtyrnobxbif93825987______________[{"name":"服务器正常","host":"https://api.98star.cn/weiboplus"}]____________ngeoir93453948beiru392nbo
